@@ -1,16 +1,20 @@
-## Hi there 👋
+Wilby
 
-<!--
-**usewilby/usewilby** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+The permission and proof layer for agentic commerce.
 
-Here are some ideas to get you started:
+AI assistants are placing orders for people. Wilby lets businesses accept those orders safely:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Businesses set the rules: which AI apps can order, and where orders get finished.
+Customers set the limits: how much an AI app can spend for them.
+Anything outside them needs the customer's Secure Approval: Face ID, a fingerprint or a texted code.
+
+Each approval comes with a signed record the business can share, and anyone can check it. The money goes straight to the business. Wilby never holds it.
+
+Start Building
+Free sandbox key: dev.usewilby.com/signup
+Quickstart: dev.usewilby.com/docs/quickstart
+API reference: dev.usewilby.com/docs/api
+Ready-made screens for websites, Flutter and React Native: in the docs
+Contact
+
+usewilby.com · hello@usewilby.com
